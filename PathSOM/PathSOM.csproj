@@ -1,0 +1,659 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4E6CCCCC-6C53-4CD9-8C82-F20F0068270A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LabSOM2D</RootNamespace>
+    <AssemblyName>PathSOM</AssemblyName>
+    <ApplicationIcon>Icon1.ico</ApplicationIcon>
+    <StartupObject>LabSOM2D.Program</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <PublishUrl>D:\Temp\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>5</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>2</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DocumentationFile>bin\Release\PathSOM.xml</DocumentationFile>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <RunCodeAnalysis>false</RunCodeAnalysis>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>D3C0D26A61D00BB9EDD9900CC6DECB1DC08F09A3</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>LabSOM2D_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accord, Version=3.8.0.0, Culture=neutral, PublicKeyToken=fa1a88e29555ccf7, processorArchitecture=MSIL">
+      <HintPath>packages\Accord.3.8.0\lib\net462\Accord.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.MachineLearning, Version=3.8.0.0, Culture=neutral, PublicKeyToken=fa1a88e29555ccf7, processorArchitecture=MSIL">
+      <HintPath>packages\Accord.MachineLearning.3.8.0\lib\net462\Accord.MachineLearning.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Math, Version=3.8.0.0, Culture=neutral, PublicKeyToken=fa1a88e29555ccf7, processorArchitecture=MSIL">
+      <HintPath>packages\Accord.Math.3.8.0\lib\net462\Accord.Math.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Math.Core, Version=3.8.0.0, Culture=neutral, PublicKeyToken=fa1a88e29555ccf7, processorArchitecture=MSIL">
+      <HintPath>packages\Accord.Math.3.8.0\lib\net462\Accord.Math.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Statistics, Version=3.8.0.0, Culture=neutral, PublicKeyToken=fa1a88e29555ccf7, processorArchitecture=MSIL">
+      <HintPath>packages\Accord.Statistics.3.8.0\lib\net462\Accord.Statistics.dll</HintPath>
+    </Reference>
+    <Reference Include="DynamicInterop, Version=0.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\DynamicInterop.0.9.1\lib\netstandard2.0\DynamicInterop.dll</HintPath>
+    </Reference>
+    <Reference Include="FuzzierSharp, Version=1.0.4.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\FuzzierSharp.3.0.1\lib\net461\FuzzierSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="MathNet.Numerics">
+      <HintPath>packages\MathNet.Numerics.3.5.0\lib\net40\MathNet.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Dynamic, Version=1.2.2.0, Culture=neutral, PublicKeyToken=7f709c5b713576e1, processorArchitecture=MSIL">
+      <HintPath>packages\DynamicLanguageRuntime.1.2.2\lib\net45\Microsoft.Dynamic.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Scripting, Version=1.2.2.0, Culture=neutral, PublicKeyToken=7f709c5b713576e1, processorArchitecture=MSIL">
+      <HintPath>packages\DynamicLanguageRuntime.1.2.2\lib\net45\Microsoft.Scripting.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Scripting.Metadata, Version=1.2.2.0, Culture=neutral, PublicKeyToken=7f709c5b713576e1, processorArchitecture=MSIL">
+      <HintPath>packages\DynamicLanguageRuntime.1.2.2\lib\net45\Microsoft.Scripting.Metadata.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Registry, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Win32.Registry.4.5.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="NDtw, Version=0.2.3.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\NDtw.0.2.3.0\lib\net40\NDtw.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK, Version=3.3.3.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>packages\OpenTK.3.3.3\lib\net20\OpenTK.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenTK.GLControl, Version=3.3.3.0, Culture=neutral, PublicKeyToken=bad199fe84eb3df4, processorArchitecture=MSIL">
+      <HintPath>packages\OpenTK.GLControl.3.3.3\lib\net20\OpenTK.GLControl.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="RabbitMQ.Client, Version=6.0.0.0, Culture=neutral, PublicKeyToken=89e7d7c5feba84ce, processorArchitecture=MSIL">
+      <HintPath>packages\RabbitMQ.Client.6.6.0\lib\net462\RabbitMQ.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="RDotNet, Version=1.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>packages\R.NET.1.9.0\lib\netstandard2.0\RDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.AccessControl, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.AccessControl.4.5.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>packages\System.Security.Principal.Windows.4.5.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Channels, Version=7.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Channels.7.0.0\lib\net462\System.Threading.Channels.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutBoxLB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutBoxLB.Designer.cs">
+      <DependentUpon>AboutBoxLB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\crtlSOM.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\crtlSOM.Designer.cs">
+      <DependentUpon>crtlSOM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\crtlSOMG.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\crtlSOMG.Designer.cs">
+      <DependentUpon>crtlSOMG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrlMapa.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrlMapa.Designer.cs">
+      <DependentUpon>UCtrlMapa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrlMapaComponenteH.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrlMapaComponenteH.Designer.cs">
+      <DependentUpon>UCtrlMapaComponenteH.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrlMeSHSelector.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrlMeSHSelector.Designer.cs">
+      <DependentUpon>UCtrlMeSHSelector.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrPanelComponentesWPF.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrPanelComponentesWPF.Designer.cs">
+      <DependentUpon>UCtrPanelComponentesWPF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrPanelMapasWPF.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrPanelMapasWPF.Designer.cs">
+      <DependentUpon>UCtrPanelMapasWPF.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\crtlCuadractic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\crtlCuadractic.Designer.cs">
+      <DependentUpon>crtlCuadractic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\usrCtrlViBlioSOMAlg.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\usrCtrlViBlioSOMAlg.Designer.cs">
+      <DependentUpon>usrCtrlViBlioSOMAlg.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FormTemnporalPrep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FormTemnporalPrep.Designer.cs">
+      <DependentUpon>FormTemnporalPrep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmChangeStep.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmChangeStep.Designer.cs">
+      <DependentUpon>frmChangeStep.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmClassificationEvaluation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmClassificationEvaluation.Designer.cs">
+      <DependentUpon>frmClassificationEvaluation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FrmDataImporter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FrmDataImporter.Designer.cs">
+      <DependentUpon>FrmDataImporter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\UCtrlTextDataImporter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\UCtrlTextDataImporter.Designer.cs">
+      <DependentUpon>UCtrlTextDataImporter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmDistanceArgsLInfinito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmDistanceArgsLInfinito.Designer.cs">
+      <DependentUpon>frmDistanceArgsLInfinito.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmIBatchParams.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmIBatchParams.Designer.cs">
+      <DependentUpon>frmIBatchParams.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmMapPopUp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmMapPopUp.Designer.cs">
+      <DependentUpon>frmMapPopUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmMultiTemporalExtraction.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmMultiTemporalExtraction.Designer.cs">
+      <DependentUpon>frmMultiTemporalExtraction.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmNeuronProperties.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmNeuronProperties.Designer.cs">
+      <DependentUpon>frmNeuronProperties.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmParameterOneNumber.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmParameterOneNumber.Designer.cs">
+      <DependentUpon>frmParameterOneNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmParametersSOM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPesosRanking.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPesosRanking.Designer.cs">
+      <DependentUpon>frmPesosRanking.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmRadarChart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmRadarChart.Designer.cs">
+      <DependentUpon>frmRadarChart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSeleccionCoordenadas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSelectClusterColor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSelectClusterColor.Designer.cs">
+      <DependentUpon>frmSelectClusterColor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmWithPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmWithPanel.Designer.cs">
+      <DependentUpon>frmWithPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmYearLabelGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmYearLabelGenerator.Designer.cs">
+      <DependentUpon>frmYearLabelGenerator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPATHSOM2D.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPATHSOM2D.Designer.cs">
+      <DependentUpon>frmPATHSOM2D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmNClusters.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmNClusters.Designer.cs">
+      <DependentUpon>frmNClusters.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmSOM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmSOM.Designer.cs">
+      <DependentUpon>frmSOM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\frmPointsSin3D.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\frmPointsSin3D.Designer.cs">
+      <DependentUpon>frmPointsSin3D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Util\dataGenerator.cs" />
+    <Compile Include="Util\NumeroLetraConverter.cs" />
+    <Compile Include="Util\pyRadar.cs" />
+    <Compile Include="Util\ReadFile.cs" />
+    <Compile Include="Util\ReadSavePoints.cs" />
+    <Compile Include="Util\R_Radar.cs" />
+    <EmbeddedResource Include="AboutBoxLB.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>AboutBoxLB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\crtlSOM.resx">
+      <DependentUpon>crtlSOM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\crtlSOMG.resx">
+      <DependentUpon>crtlSOMG.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrlMapa.resx">
+      <DependentUpon>UCtrlMapa.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrlMapaComponenteH.resx">
+      <DependentUpon>UCtrlMapaComponenteH.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrlMeSHSelector.resx">
+      <DependentUpon>UCtrlMeSHSelector.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrPanelComponentesWPF.resx">
+      <DependentUpon>UCtrPanelComponentesWPF.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrPanelMapasWPF.resx">
+      <DependentUpon>UCtrPanelMapasWPF.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\crtlCuadractic.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>crtlCuadractic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FormTemnporalPrep.resx">
+      <DependentUpon>FormTemnporalPrep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmChangeStep.resx">
+      <DependentUpon>frmChangeStep.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmClassificationEvaluation.resx">
+      <DependentUpon>frmClassificationEvaluation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FrmDataImporter.resx">
+      <DependentUpon>FrmDataImporter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\UCtrlTextDataImporter.resx">
+      <DependentUpon>UCtrlTextDataImporter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmDistanceArgsLInfinito.resx">
+      <DependentUpon>frmDistanceArgsLInfinito.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmIBatchParams.resx">
+      <DependentUpon>frmIBatchParams.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmMapPopUp.resx">
+      <DependentUpon>frmMapPopUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmMultiTemporalExtraction.resx">
+      <DependentUpon>frmMultiTemporalExtraction.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmNeuronProperties.resx">
+      <DependentUpon>frmNeuronProperties.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmParameterOneNumber.resx">
+      <DependentUpon>frmParameterOneNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmParametersSOM.resx">
+      <DependentUpon>frmParametersSOM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmPesosRanking.resx">
+      <DependentUpon>frmPesosRanking.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmRadarChart.resx">
+      <DependentUpon>frmRadarChart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSeleccionCoordenadas.resx">
+      <DependentUpon>frmSeleccionCoordenadas.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSelectClusterColor.resx">
+      <DependentUpon>frmSelectClusterColor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmWithPanel.resx">
+      <DependentUpon>frmWithPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmYearLabelGenerator.resx">
+      <DependentUpon>frmYearLabelGenerator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPATHSOM2D.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmPATHSOM2D.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmNClusters.resx">
+      <DependentUpon>frmNClusters.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmPointsSin3D.resx">
+      <DependentUpon>frmPointsSin3D.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="LabSOM2D_TemporaryKey.pfx" />
+    <None Include="Methodology.rtf">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="OpenTK.dll.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Scripts\Clustering_Scores.ipynb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Scripts\ExploringData.ipynb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="Scripts\geometricProfile.ipynb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Clustering\Clustering.csproj">
+      <Project>{822A2D92-ED3D-4EC5-801D-1C9BC20BE2DC}</Project>
+      <Name>Clustering</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ComponentesGraficosWPF\ComponentesGraficosWPF.csproj">
+      <Project>{eb8f3678-78b1-46e9-a94e-0bef05d004f6}</Project>
+      <Name>ComponentesGraficosWPF</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CsGLSOM\SOM.csproj">
+      <Project>{2b4904f3-9893-4e24-acb5-7eb7a4df32b8}</Project>
+      <Name>SOM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\OpenTKMaps\OpenTKMaps.csproj">
+      <Project>{f0d0c50a-70f1-43f3-86a3-a5c0cda581c5}</Project>
+      <Name>OpenTKMaps</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SOMViBlioSOM\SOMViBlioSOM.csproj">
+      <Project>{ED8D8EC6-4D8A-4D5D-852E-2B9C1D2DD10A}</Project>
+      <Name>SOMViBlioSOM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utilidades\Utilidades.csproj">
+      <Project>{54236ece-1211-41c5-8016-539584b1e199}</Project>
+      <Name>Utilidades</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_forward.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\info_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\last.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NewDocumentHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\next.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\openHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PlayHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PrintHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\saveHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StopHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ldnl.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\usrCtrlViBlioSOMAlg.resx">
+      <DependentUpon>usrCtrlViBlioSOMAlg.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\frmSOM.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmSOM.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="Resources\Image1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Exp1_Smooth_ECMA_W5.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Icon1.ico" />
+    <Content Include="Resources\Icon.ico" />
+    <None Include="Resources\LabSOM.bmp" />
+    <None Include="Resources\Adel2.png" />
+    <None Include="Resources\Adel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Frm\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="packages\Accord.3.8.0\build\Accord.targets" Condition="Exists('packages\Accord.3.8.0\build\Accord.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Accord.3.8.0\build\Accord.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Accord.3.8.0\build\Accord.targets'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

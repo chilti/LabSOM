@@ -1,0 +1,25 @@
+ El volumen de la unidad D no tiene etiqueta.
+ El n£mero de serie del volumen es: 40E8-3D61
+
+ Directorio de D:\jjimenez\LDNLDesarrollo\sources\vs2008\CsGLSOM\Controls
+
+24/09/2008  10:49 a.m.    <DIR>          .
+24/09/2008  10:49 a.m.    <DIR>          ..
+24/09/2008  10:49 a.m.                 0 archivos.txt
+02/09/2008  08:04 p.m.            27,248 crtlSOMG.cs
+02/09/2008  07:10 p.m.            51,664 crtlSOMG.Designer.cs
+02/09/2008  07:10 p.m.            18,115 crtlSOMG.resx
+06/06/2008  11:16 a.m.             1,665 usrCtrlComponent.cs
+06/06/2008  11:16 a.m.             5,907 usrCtrlComponent.Designer.cs
+27/08/2007  08:05 p.m.             6,018 usrCtrlComponent.resx
+06/06/2008  11:16 a.m.             4,521 usrCtrlMaps.cs
+06/06/2008  11:16 a.m.             2,032 usrCtrlMaps.Designer.cs
+24/08/2007  08:03 p.m.             5,814 usrCtrlMaps.resx
+06/06/2008  11:16 a.m.             5,154 usrCtrlMapWithSelectionOption.cs
+06/06/2008  11:16 a.m.             7,048 usrCtrlMapWithSelectionOption.Designer.cs
+27/08/2007  08:13 p.m.             6,018 usrCtrlMapWithSelectionOption.resx
+27/08/2007  07:08 p.m.               683 usrCtrolSOM.cs
+27/08/2007  06:45 p.m.             5,063 usrCtrolSOM.Designer.cs
+27/08/2007  06:45 p.m.             5,814 usrCtrolSOM.resx
+              16 archivos        152,764 bytes
+               2 dirs  12,546,117,632 bytes libres

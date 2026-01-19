@@ -1,0 +1,25 @@
+ El volumen de la unidad D no tiene etiqueta.
+ El n£mero de serie del volumen es: 40E8-3D61
+
+ Directorio de D:\jjimenez\LDNLDesarrollo\sources\vs2008\CsGLSOM\Forms
+
+24/09/2008  10:50 a.m.    <DIR>          .
+24/09/2008  10:50 a.m.    <DIR>          ..
+24/09/2008  10:50 a.m.                 0 archivos.txt
+12/06/2008  08:26 p.m.               843 frmIBatchParams.cs
+12/06/2008  08:26 p.m.             6,263 frmIBatchParams.Designer.cs
+12/06/2008  08:26 p.m.             5,814 frmIBatchParams.resx
+06/06/2008  11:16 a.m.             7,419 frmMap.cs
+27/08/2007  08:14 p.m.             6,594 frmMap.resx
+06/06/2008  11:16 a.m.            20,320 frmParametersSOM.cs
+24/08/2007  02:32 p.m.             6,022 frmParametersSOM.resx
+06/06/2008  11:16 a.m.             5,885 frmSeleccionCoordenadas.cs
+27/08/2007  02:02 p.m.            10,941 frmSeleccionCoordenadas.resx
+16/06/2008  02:03 p.m.               650 frmVInducerParams.cs
+16/06/2008  02:02 p.m.             4,772 frmVInducerParams.Designer.cs
+16/06/2008  02:02 p.m.             5,814 frmVInducerParams.resx
+17/06/2008  09:00 p.m.             9,818 frmVoronoiNetInducer.cs
+17/06/2008  08:48 p.m.            17,813 frmVoronoiNetInducer.Designer.cs
+17/06/2008  08:48 p.m.             6,191 frmVoronoiNetInducer.resx
+              16 archivos        115,159 bytes
+               2 dirs  12,546,113,536 bytes libres
