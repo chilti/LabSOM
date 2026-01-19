@@ -1,0 +1,274 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4E6CCCCC-6C53-4CD9-8C82-F20F0068270A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>LabSOM2D</RootNamespace>
+    <AssemblyName>LabSOM2D</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Ctrl\crtlCuadractic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ctrl\crtlCuadractic.Designer.cs">
+      <DependentUpon>crtlCuadractic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ctrl\crtlSOM.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ctrl\crtlSOM.Designer.cs">
+      <DependentUpon>crtlSOM.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Ctrl\crtlSOM2D.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Ctrl\crtlSOM2D.Designer.cs">
+      <DependentUpon>crtlSOM2D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLaboSOM2D.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLaboSOM2D.Designer.cs">
+      <DependentUpon>frmLaboSOM2D.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\frmData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\frmData.Designer.cs">
+      <DependentUpon>frmData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\frmPointsTorus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\frmPointsTorus.Designer.cs">
+      <DependentUpon>frmPointsTorus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm\frmPointsUnifor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm\frmPointsUnifor.Designer.cs">
+      <DependentUpon>frmPointsUnifor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Ctrl\crtlCuadractic.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>crtlCuadractic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ctrl\crtlSOM.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>crtlSOM.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ctrl\crtlSOM2D.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>crtlSOM2D.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLaboSOM2D.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmLaboSOM2D.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\frmData.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\frmPointsTorus.resx">
+      <DependentUpon>frmPointsTorus.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm\frmPointsUnifor.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmPointsUnifor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CsGLSOM\SOM.csproj">
+      <Project>{2B4904F3-9893-4E24-ACB5-7EB7A4DF32B8}</Project>
+      <Name>SOM</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CsGL\CsGL.csproj">
+      <Project>{6252BF84-1DC0-4F7F-9A95-344A62496924}</Project>
+      <Name>CsGL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Roles.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Server.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Service.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tomcat.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TomcatBanner.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\update.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Users.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Valve.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\void.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\seeding.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\starting.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stop_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\stopped.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\unknown.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\selectobj.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\selecttext.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_16.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\txt.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\xml.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\RightArrowHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SaveAllHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\saveHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\SearchFolderHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StopHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TableHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TileWindowsHorizontallyHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\XMLFileHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ZoomHS.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\xml1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\saveHS1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\settings_161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\smokeandglass_bullet2.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\StopHS1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TableHS1.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

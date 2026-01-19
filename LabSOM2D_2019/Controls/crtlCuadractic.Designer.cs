@@ -1,0 +1,148 @@
+namespace LabSOM2D.Controls
+{
+  partial class crtlCuadractic
+  {
+    /// <summary> 
+    /// Required designer variable.
+    /// </summary>
+    private System.ComponentModel.IContainer components = null;
+
+    /// <summary> 
+    /// Clean up any resources being used.
+    /// </summary>
+    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+    protected override void Dispose(bool disposing)
+    {
+      if (disposing && (components != null))
+      {
+        components.Dispose();
+      }
+      base.Dispose(disposing);
+    }
+
+    #region Component Designer generated code
+
+    /// <summary> 
+    /// Required method for Designer support - do not modify 
+    /// the contents of this method with the code editor.
+    /// </summary>
+    private void InitializeComponent()
+    {
+      this.groupBox1 = new System.Windows.Forms.GroupBox();
+      this.cbDimensions = new System.Windows.Forms.ComboBox();
+      this.lbDimensions = new System.Windows.Forms.Label();
+      this.txtScale = new System.Windows.Forms.TextBox();
+      this.lbScale = new System.Windows.Forms.Label();
+      this.txtNoPoints = new System.Windows.Forms.TextBox();
+      this.lbNoPoints = new System.Windows.Forms.Label();
+      this.btnGenerate = new System.Windows.Forms.Button();
+      this.groupBox1.SuspendLayout();
+      this.SuspendLayout();
+      // 
+      // groupBox1
+      // 
+      this.groupBox1.Controls.Add(this.cbDimensions);
+      this.groupBox1.Controls.Add(this.lbDimensions);
+      this.groupBox1.Controls.Add(this.txtScale);
+      this.groupBox1.Controls.Add(this.lbScale);
+      this.groupBox1.Controls.Add(this.txtNoPoints);
+      this.groupBox1.Controls.Add(this.lbNoPoints);
+      this.groupBox1.Location = new System.Drawing.Point(16, 12);
+      this.groupBox1.Name = "groupBox1";
+      this.groupBox1.Size = new System.Drawing.Size(224, 121);
+      this.groupBox1.TabIndex = 1;
+      this.groupBox1.TabStop = false;
+      this.groupBox1.Text = "Parameters";
+      // 
+      // cbDimensions
+      // 
+      this.cbDimensions.FormattingEnabled = true;
+      this.cbDimensions.Items.AddRange(new object[] {
+            "2",
+            "3"});
+      this.cbDimensions.Location = new System.Drawing.Point(56, 85);
+      this.cbDimensions.Name = "cbDimensions";
+      this.cbDimensions.Size = new System.Drawing.Size(150, 21);
+      this.cbDimensions.TabIndex = 5;
+      // 
+      // lbDimensions
+      // 
+      this.lbDimensions.AutoSize = true;
+      this.lbDimensions.Location = new System.Drawing.Point(6, 88);
+      this.lbDimensions.Name = "lbDimensions";
+      this.lbDimensions.Size = new System.Drawing.Size(61, 13);
+      this.lbDimensions.TabIndex = 4;
+      this.lbDimensions.Text = "Dimensions";
+      // 
+      // txtScale
+      // 
+      this.txtScale.Location = new System.Drawing.Point(80, 51);
+      this.txtScale.Name = "txtScale";
+      this.txtScale.Size = new System.Drawing.Size(126, 20);
+      this.txtScale.TabIndex = 3;
+      this.txtScale.Text = "1.0";
+      // 
+      // lbScale
+      // 
+      this.lbScale.AutoSize = true;
+      this.lbScale.Location = new System.Drawing.Point(6, 54);
+      this.lbScale.Name = "lbScale";
+      this.lbScale.Size = new System.Drawing.Size(34, 13);
+      this.lbScale.TabIndex = 2;
+      this.lbScale.Text = "Scale";
+      // 
+      // txtNoPoints
+      // 
+      this.txtNoPoints.Location = new System.Drawing.Point(80, 19);
+      this.txtNoPoints.Name = "txtNoPoints";
+      this.txtNoPoints.Size = new System.Drawing.Size(126, 20);
+      this.txtNoPoints.TabIndex = 1;
+      this.txtNoPoints.Text = "1000";
+      // 
+      // lbNoPoints
+      // 
+      this.lbNoPoints.AutoSize = true;
+      this.lbNoPoints.Location = new System.Drawing.Point(6, 22);
+      this.lbNoPoints.Name = "lbNoPoints";
+      this.lbNoPoints.Size = new System.Drawing.Size(49, 13);
+      this.lbNoPoints.TabIndex = 0;
+      this.lbNoPoints.Text = "# Points:";
+      // 
+      // btnGenerate
+      // 
+      this.btnGenerate.DialogResult = System.Windows.Forms.DialogResult.OK;
+      this.btnGenerate.Location = new System.Drawing.Point(16, 159);
+      this.btnGenerate.Name = "btnGenerate";
+      this.btnGenerate.Size = new System.Drawing.Size(75, 23);
+      this.btnGenerate.TabIndex = 2;
+      this.btnGenerate.Text = "Generarte";
+      this.btnGenerate.UseVisualStyleBackColor = true;
+      this.btnGenerate.Click += new System.EventHandler(this.btnGenerate_Click);
+      // 
+      // crtlCuadractic
+      // 
+      this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+      this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+      this.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+      this.Controls.Add(this.btnGenerate);
+      this.Controls.Add(this.groupBox1);
+      this.Name = "crtlCuadractic";
+      this.Size = new System.Drawing.Size(256, 403);
+      this.groupBox1.ResumeLayout(false);
+      this.groupBox1.PerformLayout();
+      this.ResumeLayout(false);
+
+    }
+
+    #endregion
+
+    private System.Windows.Forms.GroupBox groupBox1;
+    private System.Windows.Forms.ComboBox cbDimensions;
+    private System.Windows.Forms.Label lbDimensions;
+    private System.Windows.Forms.TextBox txtScale;
+    private System.Windows.Forms.Label lbScale;
+    private System.Windows.Forms.TextBox txtNoPoints;
+    private System.Windows.Forms.Label lbNoPoints;
+    private System.Windows.Forms.Button btnGenerate;
+  }
+}

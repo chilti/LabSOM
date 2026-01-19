@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "SOM_Console": {
+      "commandName": "Project",
+      "commandLineArgs": "data.txt pesos_15x15_data.txt 1 2 15 15 1000"
+    }
+  }
+}

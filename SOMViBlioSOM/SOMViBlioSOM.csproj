@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{ED8D8EC6-4D8A-4D5D-852E-2B9C1D2DD10A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SOMViBlioSOM</RootNamespace>
+    <AssemblyName>SOMViBlioSOM</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accord">
+      <HintPath>..\..\Repositorios\accord-net\Debug\Accord.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.MachineLearning">
+      <HintPath>..\..\Repositorios\accord-net\Debug\Accord.MachineLearning.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Math">
+      <HintPath>..\..\Repositorios\accord-net\Debug\Accord.Math.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Math.Core">
+      <HintPath>..\..\Repositorios\accord-net\Debug\Accord.Math.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Accord.Statistics">
+      <HintPath>..\..\Repositorios\accord-net\Debug\Accord.Statistics.dll</HintPath>
+    </Reference>
+    <Reference Include="DynamicInterop, Version=0.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\LabSOM2D_2019\packages\DynamicInterop.0.9.1\lib\netstandard2.0\DynamicInterop.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Win32.Registry, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\LabSOM2D_2019\packages\Microsoft.Win32.Registry.4.5.0\lib\net461\Microsoft.Win32.Registry.dll</HintPath>
+    </Reference>
+    <Reference Include="NDtw, Version=0.2.2.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\ndtw\NDtw\bin\Release\NDtw.dll</HintPath>
+    </Reference>
+    <Reference Include="RDotNet, Version=1.8.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\LabSOM2D_2019\packages\R.NET.1.8.0\lib\netstandard2.0\RDotNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Security.AccessControl, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\LabSOM2D_2019\packages\System.Security.AccessControl.4.5.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\LabSOM2D_2019\packages\System.Security.Principal.Windows.4.5.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlgoritmosClustering\Clustering.cs" />
+    <Compile Include="AlgoritmosClustering\ClusteringAUX.cs" />
+    <Compile Include="AlgoritmosClustering\SOMWardClustering.cs" />
+    <Compile Include="AlgoritmosClustering\UCtrlClustering.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="AlgoritmosClustering\UCtrlClustering.Designer.cs">
+      <DependentUpon>UCtrlClustering.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AlgoritmosClustering\WardClustering.cs" />
+    <Compile Include="AlgoritmoSOM\ASOM.cs" />
+    <Compile Include="AlgoritmoSOM\ASOMBasico.cs" />
+    <Compile Include="AlgoritmoSOM\ASOMBatch.cs" />
+    <Compile Include="AlgoritmoSOM\ASOMGrowing.cs" />
+    <Compile Include="AlgoritmoSOM\NeuronaSOM.cs" />
+    <Compile Include="AlgoritmoSOM\RedSOM.cs" />
+    <Compile Include="AlgoritmoSOM\SOM.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Canberra.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\DTW_Cost_Function_Accord.cs" />
+    <Compile Include="DistanciasMD\DTW_TSdist.cs" />
+    <Compile Include="DistanciasMD\JeffreysMatusita.cs" />
+    <Compile Include="DistanciasMD\frmDistanceArgsLInfinito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\frmDistanceArgsLInfinito.Designer.cs">
+      <DependentUpon>frmDistanceArgsLInfinito.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DistanciasMD\Infinito.cs" />
+    <Compile Include="DistanciasMD\Discreta.cs" />
+    <Compile Include="DistanciasMD\DistanciaCombinada.cs" />
+    <Compile Include="DistanciasMD\DistanciaMD.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Euclidiana.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\frmMetricaCombinada.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\frmMetricaCombinada.Designer.cs">
+      <DependentUpon>frmMetricaCombinada.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DistanciasMD\LInfinito.cs" />
+    <Compile Include="DistanciasMD\Mahalanobis.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\MahalanobisIG\MahalanobisIG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Manhattan.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Minkowski.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Pearson.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\Ranking.cs" />
+    <Compile Include="DistanciasMD\SeparacionAngular.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DistanciasMD\TSdist_R.cs" />
+    <Compile Include="Evaluadores\ErrorCuantizacion.cs" />
+    <Compile Include="Mallas\Malla.cs" />
+    <Compile Include="Mallas\MallaHexagonal.cs" />
+    <Compile Include="Matrices\Covarianza.cs" />
+    <Compile Include="Matrices\Matriz.cs" />
+    <Compile Include="Matrices\MatrizIG\MatrizIG.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="UserControl1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UserControl1.Designer.cs">
+      <DependentUpon>UserControl1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Vecindades\Vecindad.cs" />
+    <Compile Include="Vecindades\VecindadLineal.cs" />
+    <Compile Include="Vecindades\VecindadSigmoidal.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="AlgoritmosClustering\UCtrlClustering.resx">
+      <DependentUpon>UCtrlClustering.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AlgoritmoSOM\AlgoritmoSOM.AlgoritmoSOM.resources" />
+    <EmbeddedResource Include="AlgoritmoSOM\MineriaDatos.AlgoritmosEntrenamiento.AlgoritmoSOM.resources" />
+    <EmbeddedResource Include="AlgoritmoSOM\MineriaDatos.AlgoritmosEntrenamiento.SOM.resources" />
+    <EmbeddedResource Include="AlgoritmoSOM\SOM.resx">
+      <DependentUpon>SOM.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DistanciasMD\frmDistanceArgsLInfinito.resx">
+      <DependentUpon>frmDistanceArgsLInfinito.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DistanciasMD\frmMetricaCombinada.resx">
+      <DependentUpon>frmMetricaCombinada.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DistanciasMD\MahalanobisIG.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DistanciasMD\MahalanobisIG\MahalanobisIG.resx">
+      <DependentUpon>MahalanobisIG.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DistanciasMD\MahalanobisIG\MineriaDatos.DistanciaMultidimensional.MahalanobisIG.resources" />
+    <EmbeddedResource Include="DistanciasMD\MineriaDatos.DistanciaMultidimensional.MahalanobisIG.resources" />
+    <EmbeddedResource Include="Matrices\MatrizIG\MatrizIG.resx">
+      <DependentUpon>MatrizIG.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Matrices\MatrizIG\MineriaDatos.Matrices.MatrizIG.resources" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="ClassDiagram2.cd" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

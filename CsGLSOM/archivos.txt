@@ -1,0 +1,22 @@
+ El volumen de la unidad D no tiene etiqueta.
+ El n£mero de serie del volumen es: 40E8-3D61
+
+ Directorio de D:\jjimenez\LDNLDesarrollo\sources\vs2008\CsGLSOM
+
+24/09/2008  10:49 a.m.    <DIR>          .
+24/09/2008  10:49 a.m.    <DIR>          ..
+24/09/2008  10:49 a.m.                 0 archivos.txt
+08/02/2008  11:19 a.m.    <DIR>          bin
+02/09/2008  08:04 p.m.    <DIR>          Controls
+17/06/2008  09:00 p.m.    <DIR>          Forms
+02/09/2008  08:04 p.m.    <DIR>          gsl
+27/06/2008  02:12 p.m.    <DIR>          NET
+08/02/2008  11:18 a.m.    <DIR>          obj
+23/04/2008  06:04 p.m.    <DIR>          Properties
+08/02/2008  11:18 a.m.    <DIR>          Resources
+25/06/2008  05:11 p.m.            14,385 SOMComponents.csproj
+08/02/2008  11:21 a.m.               168 SOMComponents.csproj.user
+02/09/2008  07:46 p.m.    <DIR>          Templates
+02/09/2008  08:06 p.m.    <DIR>          util
+               3 archivos         14,553 bytes
+              12 dirs  12,546,121,728 bytes libres

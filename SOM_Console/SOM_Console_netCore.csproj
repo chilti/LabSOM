@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <StartupObject>SOM_Console.Program</StartupObject>
+    <ApplicationIcon />
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CsGLSOM\SOM.csproj" />
+    <ProjectReference Include="..\SOMViBlioSOM\SOMViBlioSOM.csproj" />
+  </ItemGroup>
+
+</Project>

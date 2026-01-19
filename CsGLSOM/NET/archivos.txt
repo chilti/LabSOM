@@ -1,0 +1,29 @@
+ El volumen de la unidad D no tiene etiqueta.
+ El n£mero de serie del volumen es: 40E8-3D61
+
+ Directorio de D:\jjimenez\LDNLDesarrollo\sources\vs2008\CsGLSOM\NET
+
+24/09/2008  10:50 a.m.    <DIR>          .
+24/09/2008  10:50 a.m.    <DIR>          ..
+24/09/2008  10:50 a.m.                 0 archivos.txt
+10/06/2008  01:54 p.m.    <DIR>          Batch
+26/11/2007  05:23 p.m.             7,246 Batch.zip
+28/02/2007  05:49 p.m.             6,224 BatchSOMTrainer.cs
+06/06/2008  11:16 a.m.    <DIR>          FBatch
+16/06/2008  02:07 p.m.    <DIR>          IBatch
+06/06/2008  11:16 a.m.    <DIR>          Mary
+06/06/2008  11:16 a.m.    <DIR>          MultiSOM
+14/04/2008  12:00 p.m.             3,978 Net.cd
+06/06/2008  11:16 a.m.            13,456 Net.cs
+06/06/2008  11:16 a.m.             5,901 Net3d.cs
+23/04/2008  06:04 p.m.             3,242 NetExpandida.cd
+06/06/2008  11:16 a.m.            15,449 Neuron.cs
+15/11/2006  03:38 p.m.             4,730 NeuronSOM.cs
+06/06/2008  11:16 a.m.             5,133 SOM1D.cs
+06/06/2008  11:16 a.m.             2,651 SOMEvaluator.cs
+06/06/2008  11:16 a.m.             3,209 SOMParameters.cs
+27/06/2008  02:12 p.m.             8,172 SOMTrainer.cs
+06/06/2008  11:16 a.m.             3,620 SOMTrainer2.cs
+16/06/2008  07:24 p.m.    <DIR>          VoronoiNet
+              14 archivos         83,011 bytes
+               8 dirs  12,546,105,344 bytes libres

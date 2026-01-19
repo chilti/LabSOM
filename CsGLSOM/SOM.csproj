@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2B4904F3-9893-4E24-ACB5-7EB7A4DF32B8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SOM</RootNamespace>
+    <AssemblyName>SOM</AssemblyName>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MathNet.Numerics">
+      <HintPath>..\LabSOM2D\packages\MathNet.Numerics.3.5.0\lib\net40\MathNet.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration">
+      <HintPath>C:\Windows\assembly\GAC_MSIL\WindowsFormsIntegration\3.0.0.0__31bf3856ad364e35\WindowsFormsIntegration.dll</HintPath>
+      <RequiredTargetFramework>3.0</RequiredTargetFramework>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="NET\Batch\BatchNeuron.cs" />
+    <Compile Include="NET\Batch\BatchSOM.cs" />
+    <Compile Include="NET\Batch\BatchSOMParameters.cs" />
+    <Compile Include="NET\Batch\BatchSOMTrainer.cs" />
+    <Compile Include="NET\Mapas\Mapas.cs" />
+    <Compile Include="NET\Mapas\MapaColores.cs" />
+    <Compile Include="NET\Mary\Distancia.cs" />
+    <Compile Include="NET\Mary\somMary.cs" />
+    <Compile Include="NET\MultiSOM\MultiSOM.cs" />
+    <Compile Include="NET\Net.cs" />
+    <Compile Include="NET\Net3d.cs" />
+    <Compile Include="NET\Neuron.cs" />
+    <Compile Include="NET\SharedData.cs" />
+    <Compile Include="NET\SOM1D.cs" />
+    <Compile Include="NET\SOMEvaluator.cs" />
+    <Compile Include="NET\SOMParameters.cs" />
+    <Compile Include="NET\SOMTrainer.cs" />
+    <Compile Include="NET\VoronoiNet\VoronoiNetInducer.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="util\CVector.cs" />
+    <Compile Include="util\DivByDifMinMax.cs" />
+    <Compile Include="util\DivByMaxScaler.cs" />
+    <Compile Include="util\MinMaxScaler.cs" />
+    <Compile Include="util\Scaler.cs" />
+    <Compile Include="util\StandardizeScaler.cs" />
+    <Compile Include="util\Util.cs" />
+    <Compile Include="Visualization\bubbleChart.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Visualization\bubbleChart.Designer.cs">
+      <DependentUpon>bubbleChart.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Visualization\bubbleChart.resx">
+      <DependentUpon>bubbleChart.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Clustering\Clustering.csproj">
+      <Project>{822A2D92-ED3D-4EC5-801D-1C9BC20BE2DC}</Project>
+      <Name>Clustering</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SOMViBlioSOM\SOMViBlioSOM.csproj">
+      <Project>{ED8D8EC6-4D8A-4D5D-852E-2B9C1D2DD10A}</Project>
+      <Name>SOMViBlioSOM</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="packages.config" />
+    <None Include="Resources\Adel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Adel2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow_forward.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\file.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\Icon.ico" />
+    <None Include="NET\NetExpandida.cd" />
+    <None Include="NET\Net.cd" />
+    <None Include="Resources\StopHS.png" />
+    <None Include="Resources\settings_16.png" />
+    <None Include="Resources\saveHS.png" />
+    <None Include="Resources\PrintHS.png" />
+    <None Include="Resources\PlayHS.png" />
+    <None Include="Resources\openHS.png" />
+    <None Include="Resources\next.gif" />
+    <None Include="Resources\NewDocumentHS.png" />
+    <None Include="Resources\ldnl.PNG" />
+    <None Include="Resources\last.gif" />
+    <None Include="Resources\info_16.png" />
+    <None Include="Resources\Image1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="NET\ViSOM\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

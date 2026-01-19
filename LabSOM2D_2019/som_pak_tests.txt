@@ -1,0 +1,8 @@
+If LabSOM can not run som_pak programs. Run from the console and from this directory the following commands (these commandds are run by LabSOM):
+
+./som_pak/lininit.exe -xdim 10 -ydim 10 -din dataSOMPak.txt -cout som_pak/code1.map -topol hexa -neigh gaussian
+
+./som_pak/vsom -din dataSOMPak.txt -cin som_pak/code1.map -cout som_pak/code1.map -rlen 1000 -alpha 0.1  -radius 4
+        
+   
+

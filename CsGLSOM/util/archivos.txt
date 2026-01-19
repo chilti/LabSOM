@@ -1,0 +1,17 @@
+ El volumen de la unidad D no tiene etiqueta.
+ El n£mero de serie del volumen es: 40E8-3D61
+
+ Directorio de D:\jjimenez\LDNLDesarrollo\sources\vs2008\CsGLSOM\util
+
+24/09/2008  10:52 a.m.    <DIR>          .
+24/09/2008  10:52 a.m.    <DIR>          ..
+24/09/2008  10:52 a.m.                 0 archivos.txt
+06/06/2008  11:16 a.m.             7,859 Camera.cs
+06/06/2008  11:16 a.m.             4,030 CVector.cs
+06/06/2008  11:16 a.m.            27,535 dataGenerator.cs
+06/06/2008  11:16 a.m.             3,088 NumeroLetraConverter.cs
+02/09/2008  08:06 p.m.             7,647 ReadFile.cs
+06/06/2008  11:16 a.m.             2,317 ReadSavePoints.cs
+06/06/2008  11:16 a.m.               890 Util.cs
+               8 archivos         53,366 bytes
+               2 dirs  12,545,241,088 bytes libres

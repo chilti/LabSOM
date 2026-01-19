@@ -1,0 +1,42 @@
+TODO. 
+Hacer conjuntos de etiquetas por pestaña.
+Visualizar datos cargados. 
+Gestor de conjuntos de datos
+Visualizador de datos en 3 dimensiones
+
+Métrica LInfinito
+Normalizar los datos por la componente mayor y almacenar los indices de las componentes en las que alcanza maximos.
+En la métrica LInfonito normalizar el vector de pesos de la misma manera
+
+3 de marzo.
+Se modificó UCtrlPanelCompoentesWPF para que los mapas de componentes puedan guardarse con los nombres de las componentes. PAra que se guarden de esta manera, hayq ue dejar el nombre tal 
+y como aparece en el cuadro de diálogo.
+
+27 de Febrero de 2016
+Se agregaron los menúes par la normalización, estandarizaciónb y min max.
+Se agregó una colección para mantener varios conjuntos de entrenamiento. Cada vez que se aplica una normalización, 
+se agrega un nuevo conjunto de entrenamiento a la colección. 
+
+19 de febrero de 2016.
+Estandarizacion de las componentes:
+
+1. Estandarización.
+Cáculo de la desviación estandar y media aritmetica para estandarizar las variables(componentes)
+media aritmetica miu =  (suma (Xi))/n
+desviacioon estandar sigma = raizCuadrada(1/n * suma (x - media)^2)
+desviaciòn estandar con correccion Bessel
+desviacioon estandar sigma = raizCuadrada([1/(n-1)] * suma (x - media)^2)
+
+2. Normalizacion de los patrones
+Se calcula la norma euclidiana de cada dato y se divide cada componente del vector dato para convertirlos en vectores unitarios.
+
+Min-Max Normalization. Se escalan las componentes o variables para que queden entre 0 y 1
+
+
+3. 20 de enero de 2016
+Se arregló el método que asigna los colores a los clusters. Se utiliza el arreglo de 489 colores. Cuando se sobrepasa, se asigna aleatoriamente un color que es guardado en un hastable para que todas las neuronas que pertenecen a ese cluster puedan recuperar el color.
+
+
+Diembre de 2015
+Se agregó una pestaña de mapas en los que se dibajan la u-.matrix, frecuencia y error de cuantización usando la biblioteca openTK. La idea es deshabilitar la pestaña de mapas que usan Windows presentation foundation cuando el sistema esta siendo ejecutado en un sistema operativo diferente a windows. Eventualmente, los mapas de opentk podrían sustituir a los de WP, pero el problema son los eventos.
+

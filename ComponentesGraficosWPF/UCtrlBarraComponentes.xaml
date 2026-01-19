@@ -1,0 +1,11 @@
+﻿<UserControl x:Class="ComponentesGraficosWPF.UCtrlBarraComponentes"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    SizeChanged="UserControl_SizeChanged">
+    
+    <Grid  DataContext="{Binding ElementName=parent}">
+        <Rectangle Name="rectangulo" Stroke="Black" StrokeThickness="0.5" />        
+
+
+    </Grid>
+</UserControl>

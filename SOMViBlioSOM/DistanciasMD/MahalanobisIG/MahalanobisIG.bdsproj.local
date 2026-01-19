@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2008/05/23 14:05:03.265.cs,C:\Documents and Settings\Erikzon\Mis documentos\UNAM\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG\UserControl.cs=C:\Documents and Settings\Erikzon\Mis documentos\UNAM\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG\MahalanobisIG.cs</Transaction>
+    <Transaction>2008/05/23 14:05:03.265.resx,C:\Documents and Settings\Erikzon\Mis documentos\UNAM\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG\UserControl.resx=C:\Documents and Settings\Erikzon\Mis documentos\UNAM\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG\MahalanobisIG.resx</Transaction>
+    <Transaction>2008/05/23 17:26:36.125.dll,c:\documents and settings\erikzon\mis documentos\unam\vibliosom\con bd\vibliosom 1.0\matrices\bin\release\Matrices.dll=</Transaction>
+  </Transactions>
+</BorlandProject>

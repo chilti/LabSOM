@@ -1,0 +1,6 @@
+Nombres;Artículos en Revistas;Artículos en Memorias;Capítulos de Libros;Libros;Tesis de Doctorado;Tesis de Maestría;Tesis de Licenciatura;Profesores;Técnicos;Investigadores;Prototipos de sistemas de software;Software validado con los usuarios;Bases de datos y Sisitemas informáticos;Revisión y/o elaboración de normas
+Ciencia Computacional;55;25;1;1;2;14;4;9;8;8;8;4;4;0
+Ciencia y Tecnología Informática;19;17;3;;6;7;3;2;21;12;9;5;7;1
+Tecnologías para la Educación;7;24;4;1;1;3;7;8;15;3;3;1;8;0
+Tecnologías de la Información  y Desarrollo de Software;1;4;0;0;0;0;0;2;22;0;0;0;8;1
+Investigación Social;0;1;3;3;0;2;1;3;10;6;0;0;5;0

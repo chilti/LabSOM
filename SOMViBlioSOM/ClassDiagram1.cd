@@ -1,0 +1,291 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="MineriaDatos.AlgoritmosClustering.Clustering" Collapsed="true">
+    <Position X="6.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAChAEBQAABCQSHAAggAgACAAAAaAAoAAAIIAAQEA=</HashCode>
+      <FileName>AlgoritmosClustering\Clustering.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosClustering.ClusteringAUX" Collapsed="true">
+    <Position X="28.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEAAAAEABAAACQCDAAAAAAAAAAAAIAEAAAAIAAAAAA=</HashCode>
+      <FileName>AlgoritmosClustering\ClusteringAUX.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosClustering.SOMWardClustering" Collapsed="true">
+    <Position X="5.5" Y="7.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAAAASEAAAAAQAAAAAACAAAAAAAAAQAAA=</HashCode>
+      <FileName>AlgoritmosClustering\SOMWardClustering.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosClustering.UCtrlClustering" Collapsed="true">
+    <Position X="30" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EIEBCBA0VSEAIDAABGCAABQWEAAEAIACI2AAIALCigk=</HashCode>
+      <FileName>AlgoritmosClustering\UCtrlClustering.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosClustering.WardClustering" Collapsed="true">
+    <Position X="7.75" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAACAAAAAAAAAASEAAAAAAAAAAAACAAAAAAAAAAAAA=</HashCode>
+      <FileName>AlgoritmosClustering\WardClustering.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.ASOM" Collapsed="true">
+    <Position X="3" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAQAAAABUAAoAAABCCICgEAAAIRAAAAARCICACAAAA=</HashCode>
+      <FileName>AlgoritmoSOM\ASOM.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.ASOMBasico" Collapsed="true">
+    <Position X="5.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAIAgAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>AlgoritmoSOM\ASOMBasico.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.ASOMBatch" Collapsed="true">
+    <Position X="0.75" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAIAgAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>AlgoritmoSOM\ASOMBatch.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.ASOMGrowing" Collapsed="true">
+    <Position X="3" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAIAgAACAAAAAAABGAQAEgAAAA=</HashCode>
+      <FileName>AlgoritmoSOM\ASOMGrowing.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.NeuronaSOM" Collapsed="true">
+    <Position X="31.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABEEAAACBAAACAAAAAwAEAAFAZAAAQAQAABAABAGQ=</HashCode>
+      <FileName>AlgoritmoSOM\NeuronaSOM.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.RedSOM" Collapsed="true">
+    <Position X="26.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAAIIACEACAAFiAAGAIg7gAAAAAwAAGQocAgEAVMAAA=</HashCode>
+      <FileName>AlgoritmoSOM\RedSOM.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.SOM" Collapsed="true">
+    <Position X="28.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>mKCSCIEEATEoYDgUBGCASAHCcACQSAAANSBEAQBEyGo=</HashCode>
+      <FileName>AlgoritmoSOM\SOM.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SOMViBlioSOM.Class1" Collapsed="true">
+    <Position X="26.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Class1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SOMViBlioSOM.UserControl1" Collapsed="true">
+    <Position X="31.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>UserControl1.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Canberra" Collapsed="true">
+    <Position X="1.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Canberra.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Discreta" Collapsed="true">
+    <Position X="6" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Discreta.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.DistanciaCombinada" Collapsed="true">
+    <Position X="12.75" Y="1.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAABBAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAUEAA=</HashCode>
+      <FileName>DistanciasMD\DistanciaCombinada.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.DistanciaYComponentes" Collapsed="true">
+    <Position X="31.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AACABEAAgABAAAACAAAAAAAAAAAAAAAAAABAAAAAQAQ=</HashCode>
+      <FileName>DistanciasMD\DistanciaCombinada.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.DistanciaMD" Collapsed="true">
+    <Position X="12.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACAAAAAAAAAAACCAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DistanciasMD\DistanciaMD.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Euclidiana" Collapsed="true">
+    <Position X="21.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Euclidiana.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.frmDistanceArgsLInfinito" Collapsed="true">
+    <Position X="28.25" Y="1.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAQAACAAAACAAAAAAAAACAAAAIASAA=</HashCode>
+      <FileName>DistanciasMD\frmDistanceArgsLInfinito.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.frmMetricaCombinada" Collapsed="true">
+    <Position X="30" Y="1.5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAECQAADACIJg5kAFBOBIDCygAYLyAARgCAgIEBAaA0=</HashCode>
+      <FileName>DistanciasMD\frmMetricaCombinada.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Infinito" Collapsed="true">
+    <Position X="8.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Infinito.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.LInfinito" Collapsed="true">
+    <Position X="17.25" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQIAAAAAAAAAAACIAAAAAAAAAAEIAAAQBAAIAAEAAQ=</HashCode>
+      <FileName>DistanciasMD\LInfinito.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Maximos" Collapsed="true">
+    <Position X="30" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AJAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAACQBAA=</HashCode>
+      <FileName>DistanciasMD\LInfinito.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Mahalanobis" Collapsed="true">
+    <Position X="24" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAgAAAAIAAAA=</HashCode>
+      <FileName>DistanciasMD\Mahalanobis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.MahalanobisIG" Collapsed="true">
+    <Position X="31.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BAAACAAAASAIJJgABCCgQDACEADgAACAAAAAiAEhAAg=</HashCode>
+      <FileName>DistanciasMD\MahalanobisIG\MahalanobisIG.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Manhattan" Collapsed="true">
+    <Position X="3.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Manhattan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Minkowski" Collapsed="true">
+    <Position X="10.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAABAAAEAQA=</HashCode>
+      <FileName>DistanciasMD\Minkowski.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.Pearson" Collapsed="true">
+    <Position X="15" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAQAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\Pearson.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.DistanciaMultidimensional.SeparacionAngular" Collapsed="true">
+    <Position X="19.5" Y="1.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>DistanciasMD\SeparacionAngular.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.EvaluadoresSOM.ErrorCuantizacion" Collapsed="true">
+    <Position X="26.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAgAAAAIAAAAAAEAAA=</HashCode>
+      <FileName>Evaluadores\ErrorCuantizacion.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.Mallas.Malla" Collapsed="true">
+    <Position X="0.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAEAAACAAAAAAAAAAAACAAAAAAAAAAAAI=</HashCode>
+      <FileName>Mallas\Malla.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.Mallas.MallaHexagonal" Collapsed="true">
+    <Position X="0.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAA=</HashCode>
+      <FileName>Mallas\MallaHexagonal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.Matrices.Covarianza" Collapsed="true">
+    <Position X="30" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAQAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>Matrices\Covarianza.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.Matrices.Matriz" Collapsed="true">
+    <Position X="26.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACARQAAEAAAAEiAA6EUAgAIAAAAIEKBACAABggAAAiA=</HashCode>
+      <FileName>Matrices\Matriz.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.Matrices.MatrizIG" Collapsed="true">
+    <Position X="28.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABACAAAQaAIAIgABgCAAAACAADgEAAQAAAAAQAAAAg=</HashCode>
+      <FileName>Matrices\MatrizIG\MatrizIG.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.Vecindades.Vecindad" Collapsed="true">
+    <Position X="1.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAARAAAAAAAAAAACAAAAAAAAEAAABAAAAAAAAAAAAQ=</HashCode>
+      <FileName>Vecindades\Vecindad.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.Vecindades.VecindadLineal" Collapsed="true">
+    <Position X="0.5" Y="7.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Vecindades\VecindadLineal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="MineriaDatos.AlgoritmosEntrenamiento.Vecindades.VecindadSigmoidal" Collapsed="true">
+    <Position X="2.75" Y="7.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAQAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Vecindades\VecindadSigmoidal.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="MineriaDatos.DistanciaMultidimensional.ArgsDistType" Collapsed="true">
+    <Position X="26.5" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAAAAAAAAAAIAAAAAAAACAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>DistanciasMD\LInfinito.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

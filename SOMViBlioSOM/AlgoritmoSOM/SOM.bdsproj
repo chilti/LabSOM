@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<PersonalityInfo>
+		<Option>
+			<Option Name="Personality">CSharp.Personality</Option>
+			<Option Name="ProjectType">Application</Option>
+			<Option Name="Version">2.0</Option>
+			<Option Name="GUID">{50A2DCCF-F76D-4547-B9C5-08631C8460A7}</Option>
+		</Option>
+	</PersonalityInfo>
+	<CSharp.Personality>
+		<Options>
+			<SelectedOptionSet>
+				<SelectedOptionSet Name="OptionsSet">Release</SelectedOptionSet>
+			</SelectedOptionSet>
+			<OptionsSet Name="Release">
+				<Options>
+					<Options Name="Warning">4</Options>
+					<Options Name="Incremental">False</Options>
+					<Options Name="DocumentationFile"></Options>
+					<Options Name="DefaultNamespace">AlgoritmoSOM</Options>
+					<Options Name="DebugInformation">False</Options>
+					<Options Name="Optimization">True</Options>
+					<Options Name="Overflow">False</Options>
+					<Options Name="ivUnsafe">False</Options>
+					<Options Name="WarningAsError">False</Options>
+					<Options Name="Defines">TRACE</Options>
+					<Options Name="TargetName"></Options>
+					<Options Name="TargetType">Assembly</Options>
+					<Options Name="Main"></Options>
+					<Options Name="BaseAddress">285212672</Options>
+					<Options Name="BuildInOutput">False</Options>
+					<Options Name="OutputDirectory">bin\Release</Options>
+					<Options Name="RunParams"></Options>
+					<Options Name="HostApplication"></Options>
+					<Options Name="Launcher"></Options>
+					<Options Name="UseLauncher">False</Options>
+					<Options Name="DebugCWD"></Options>
+					<Options Name="LoadAllSymbols">True</Options>
+					<Options Name="LoadUnspecifiedSymbols">False</Options>
+					<Options Name="Debug Symbols Search Path"></Options>
+					<Options Name="AspNetUseHostServer">False</Options>
+					<Options Name="AspNetLaunchBrowser">False</Options>
+					<Options Name="AspNetStartPage"></Options>
+					<Options Name="AspNetHostServer">IIS</Options>
+					<Options Name="AspNetCassiniPortIndex">0</Options>
+					<Options Name="AspNetCassiniStartup">ProjectRun</Options>
+					<Options Name="AspNetIISVirtualDirectory"></Options>
+					<Options Name="AspNetHTTPAddress"></Options>
+					<Options Name="AspNetCassiniHTTPAddress"></Options>
+				</Options>
+			</OptionsSet>
+			<OptionsSet Name="Debug">
+				<Options>
+					<Options Name="Warning">4</Options>
+					<Options Name="Incremental">True</Options>
+					<Options Name="DocumentationFile"></Options>
+					<Options Name="DefaultNamespace">AlgoritmoSOM</Options>
+					<Options Name="DebugInformation">True</Options>
+					<Options Name="Optimization">False</Options>
+					<Options Name="Overflow">False</Options>
+					<Options Name="ivUnsafe">False</Options>
+					<Options Name="WarningAsError">False</Options>
+					<Options Name="Defines">TRACE;DEBUG</Options>
+					<Options Name="TargetName"></Options>
+					<Options Name="TargetType">Assembly</Options>
+					<Options Name="Main"></Options>
+					<Options Name="BaseAddress">285212672</Options>
+					<Options Name="BuildInOutput">False</Options>
+					<Options Name="OutputDirectory">bin\Debug</Options>
+					<Options Name="RunParams"></Options>
+					<Options Name="HostApplication"></Options>
+					<Options Name="Launcher"></Options>
+					<Options Name="UseLauncher">False</Options>
+					<Options Name="DebugCWD"></Options>
+					<Options Name="LoadAllSymbols">True</Options>
+					<Options Name="LoadUnspecifiedSymbols">False</Options>
+					<Options Name="Debug Symbols Search Path"></Options>
+					<Options Name="AspNetUseHostServer">False</Options>
+					<Options Name="AspNetLaunchBrowser">False</Options>
+					<Options Name="AspNetStartPage"></Options>
+					<Options Name="AspNetHostServer">IIS</Options>
+					<Options Name="AspNetCassiniPortIndex">0</Options>
+					<Options Name="AspNetCassiniStartup">ProjectRun</Options>
+					<Options Name="AspNetIISVirtualDirectory"></Options>
+					<Options Name="AspNetHTTPAddress"></Options>
+					<Options Name="AspNetCassiniHTTPAddress"></Options>
+				</Options>
+			</OptionsSet>
+		</Options>  <FileList>
+      <File FileName="SOM.resx" ContainerId="ResXCompiler" ModuleName="SOM.resx" Parent="SOM.cs"/>
+      <File FileName="$(SystemRoot)\microsoft.net\framework\v1.1.4322\System.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="System" AssemblyName="System" Version="1.0.5000.0"/>
+      <File FileName="$(SystemRoot)\microsoft.net\framework\v1.1.4322\System.Data.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="System.Data" AssemblyName="System.Data" Version="1.0.5000.0"/>
+      <File FileName="$(SystemRoot)\microsoft.net\framework\v1.1.4322\System.Drawing.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="System.Drawing" AssemblyName="System.Drawing" Version="1.0.5000.0"/>
+      <File FileName="$(SystemRoot)\microsoft.net\framework\v1.1.4322\System.Windows.Forms.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="System.Windows.Forms" AssemblyName="System.Windows.Forms" Version="1.0.5000.0"/>
+      <File FileName="$(SystemRoot)\microsoft.net\framework\v1.1.4322\System.XML.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="System.XML" AssemblyName="System.XML" Version="1.0.5000.0"/>
+      <File FileName="SOM.cs" ContainerId="CSharpCompiler" ModuleName="SOM" FileTypeString="System.Windows.Forms.UserControl" RootComponentClassName="MineriaDatos.AlgoritmosEntrenamiento.SOM"/>
+      <File FileName="AssemblyInfo.cs" ContainerId="CSharpCompiler" ModuleName="AssemblyInfo"/>
+      <File FileName="..\Vecindades\Vecindad.cs" ContainerId="CSharpCompiler" ModuleName="Vecindad"/>
+      <File FileName="..\Vecindades\VecindadLineal.cs" ContainerId="CSharpCompiler" ModuleName="VecindadLineal"/>
+      <File FileName="..\Vecindades\VecindadSigmoidal.cs" ContainerId="CSharpCompiler" ModuleName="VecindadSigmoidal"/>
+      <File FileName="..\Mallas\Malla.cs" ContainerId="CSharpCompiler" ModuleName="Malla"/>
+      <File FileName="..\Mallas\MallaHexagonal.cs" ContainerId="CSharpCompiler" ModuleName="MallaHexagonal"/>
+      <File FileName="..\Evaluadores\ErrorCuantizacion.cs" ContainerId="CSharpCompiler" ModuleName="ErrorCuantizacion"/>
+      <File FileName="RedSOM.cs" ContainerId="CSharpCompiler" ModuleName="RedSOM"/>
+      <File FileName="ASOM.cs" ContainerId="CSharpCompiler" ModuleName="ASOM"/>
+      <File FileName="ASOMBasico.cs" ContainerId="CSharpCompiler" ModuleName="ASOMBasico"/>
+      <File FileName="ASOMBatch.cs" ContainerId="CSharpCompiler" ModuleName="ASOMBatch"/>
+      <File FileName="ASOMGrowing.cs" ContainerId="CSharpCompiler" ModuleName="ASOMGrowing"/>
+      <File FileName="NeuronaSOM.cs" ContainerId="CSharpCompiler" ModuleName="NeuronaSOM"/>
+      <File FileName="..\..\distanciasmd\bin\release\DistanciasMD.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="DistanciasMD" AssemblyName="DistanciasMD" Version="1.0.3065.25382"/>
+      <File FileName="..\..\distanciasmd\bin\release\Matrices.dll" ContainerId="DotNetAssemblyCompiler" ModuleName="Matrices" AssemblyName="Matrices" Version="1.0.3026.24633"/>
+      <File FileName="..\..\distanciasmd\mahalanobisig\bin\release\MahalanobisIG.dll" ContainerId="DotNetAssemblyCompiler" AssemblyName="MahalanobisIG" Version="1.0.3065.25333"/>
+    </FileList>
+  </CSharp.Personality>
+	<StarTeamAssociation></StarTeamAssociation>
+	<StarTeamNonRelativeFiles></StarTeamNonRelativeFiles>
+</BorlandProject>

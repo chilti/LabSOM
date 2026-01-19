@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2007/10/24 11:17:07.390.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\UserControl.cs=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\AlgoritmoSOM.cs</Transaction>
+    <Transaction>2007/10/24 11:17:07.406.resx,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\UserControl.resx=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\AlgoritmoSOM.resx</Transaction>
+    <Transaction>2007/10/24 11:20:59.796.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\Resultados\Resultados.cs=</Transaction>
+    <Transaction>2007/10/24 11:20:59.796.resx,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\Resultados\Resultados.resx=</Transaction>
+    <Transaction>2007/10/24 11:45:28.671.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\SOM.cs=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\ASOM.cs</Transaction>
+    <Transaction>2007/10/24 11:56:51.390.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\ASOMBasico.cs=</Transaction>
+    <Transaction>2007/10/24 11:56:53.562.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\ASOMBatch.cs=</Transaction>
+    <Transaction>2007/10/24 11:56:56.234.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\ASOMGrowing.cs=</Transaction>
+    <Transaction>2007/10/24 11:56:59.921.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\NeuronaSOM.cs=</Transaction>
+    <Transaction>2007/10/24 11:57:02.671.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\ASOM.cs=</Transaction>
+    <Transaction>2007/10/24 11:57:06.515.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\RedSOM.cs=</Transaction>
+    <Transaction>2007/10/24 12:01:55.125.bdsproj,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\AlgoritmoSOM.bdsproj=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\SOM.bdsproj</Transaction>
+    <Transaction>2007/10/24 12:02:22.953.cs,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\AlgoritmoSOM.cs=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\SOM.cs</Transaction>
+    <Transaction>2007/10/24 12:02:22.953.resx,C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\AlgoritmoSOM.resx=C:\Documents and Settings\Mary Carmen\Escritorio\ViBlioSOM 1.0\AlgoritmosEntrenamiento\AlgoritmoSOM\SOM.resx</Transaction>
+    <Transaction>2008/04/15 09:46:39.890.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\Matrices\Covarianza.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:42.703.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\Matrices\Matriz.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:45.234.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\Matrices\MatrizIG.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:45.250.resx,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\Matrices\MatrizIG.resx=</Transaction>
+    <Transaction>2008/04/15 09:46:48.890.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Canberra.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:51.734.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\DistanciaMD.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:54.171.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Euclidiana.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:56.906.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Mahalanobis.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:59.406.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG.cs=</Transaction>
+    <Transaction>2008/04/15 09:46:59.406.resx,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\MahalanobisIG.resx=</Transaction>
+    <Transaction>2008/04/15 09:47:02.484.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Manhattan.cs=</Transaction>
+    <Transaction>2008/04/15 09:47:04.984.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Minkowski.cs=</Transaction>
+    <Transaction>2008/04/15 09:47:07.437.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\Pearson.cs=</Transaction>
+    <Transaction>2008/04/15 09:47:11.328.cs,C:\Documents and Settings\Ramón\Mis documentos\ViblioSOM\con BD\ViBlioSOM 1.0\DistanciasMD\SeparacionAngular.cs=</Transaction>
+  </Transactions>
+</BorlandProject>
